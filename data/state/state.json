@@ -6,7 +6,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -15,7 +15,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -24,7 +24,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -33,7 +33,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -42,7 +42,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -51,7 +51,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -60,7 +60,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -69,14 +69,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"muenchner-vhs-gmbh": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -228,14 +228,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-aichach-friedberg-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-11-05T13:10:11.220Z",
 			"last_robots_skip_at": "2026-11-05T13:10:11.220Z",
@@ -247,7 +247,7 @@
 					"time_known": true,
 					"place": "Aichach; Feuerhaus; Kursraum",
 					"address": "Martinstrasse 17 + 19, 86551 Aichach",
-					"status": "unknown",
+					"status": "booked_out",
 					"deadline": null,
 					"registration_method": "online",
 					"source_url": "https://www.vhs-aichach-friedberg.de/programm/einbuergerungstest/kurs/Einbuergerungstest/G40203-18",
@@ -287,7 +287,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -296,8 +296,8 @@
 			"last_checked_at": "2026-11-15T12:43:01.925Z",
 			"last_success_at": "2026-11-15T12:43:01.925Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-arberland@2027-02-23T09:00",
@@ -323,8 +323,8 @@
 		},
 		"vhs-aschaffenburg": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -436,13 +436,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-bad-kisingen-und-hammelburg": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-26T15:09:00.478Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-11-29T14:12:18.648Z",
@@ -492,7 +492,7 @@
 		},
 		"vhs-bad-reichenhall": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-16T13:36:40.622Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -622,7 +622,7 @@
 		},
 		"vhs-bamberg": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-11T12:41:51.728Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -631,7 +631,7 @@
 		},
 		"vhs-bamberg-land-e-v": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-11T12:41:51.728Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -643,13 +643,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-beilngries-e-v": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-15T12:43:01.925Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -779,8 +779,8 @@
 		},
 		"vhs-buchloe-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -812,13 +812,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-coburg-ggmbh": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-09T13:52:07.041Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-11-10T13:27:14.704Z",
@@ -948,8 +948,8 @@
 		},
 		"vhs-dachau-gmbh": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -1198,7 +1198,7 @@
 		},
 		"vhs-deggendorfer-land-e-v": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-12-04T05:55:20.421Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -1231,8 +1231,8 @@
 			"last_checked_at": "2026-11-10T13:27:14.704Z",
 			"last_success_at": "2026-11-03T12:45:57.831Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": []
 		},
 		"vhs-der-stadt-landsberg-lech": {
@@ -1240,7 +1240,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -1249,7 +1249,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -1258,7 +1258,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -1267,8 +1267,8 @@
 			"last_checked_at": "2026-11-11T12:41:51.728Z",
 			"last_success_at": "2026-11-09T13:52:07.041Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": []
 		},
 		"vhs-des-landkreises-wunsiedel": {
@@ -1276,8 +1276,8 @@
 			"last_checked_at": "2026-11-11T12:41:51.728Z",
 			"last_success_at": "2026-11-09T13:52:07.041Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-des-landkreises-wunsiedel@2027-01-14T13:00",
@@ -1526,7 +1526,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -1535,14 +1535,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-dingolfing-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -1654,8 +1654,8 @@
 			"last_checked_at": "2026-11-22T13:18:50.677Z",
 			"last_success_at": "2026-11-22T13:18:50.677Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-donauwoerth@2026-12-18T18:00",
@@ -1701,7 +1701,7 @@
 		},
 		"vhs-ebersberger-land-grafing-bei-muenchen": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-16T13:36:40.622Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -1713,8 +1713,8 @@
 			"last_checked_at": "2026-11-15T12:43:01.925Z",
 			"last_success_at": "2026-11-15T12:43:01.925Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-erlangen@2027-01-14T15:00",
@@ -1880,7 +1880,7 @@
 		},
 		"vhs-f-d-landkreis-regensburg-e-v": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-03T12:45:57.831Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-11-09T13:52:07.041Z",
@@ -2093,8 +2093,8 @@
 			"last_checked_at": "2026-11-11T12:41:51.728Z",
 			"last_success_at": "2026-11-09T13:52:07.041Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-fichtelgebirge@2027-01-14T13:00",
@@ -2343,13 +2343,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-fuerth-ggmbh": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-04T12:58:21.646Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-11-09T13:52:07.041Z",
@@ -2382,14 +2382,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-germering-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -2458,8 +2458,8 @@
 		},
 		"vhs-geschaeftsstelle-neufarn-hallbergmoos": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -2588,8 +2588,8 @@
 		},
 		"vhs-groebenzell-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -2600,7 +2600,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -2609,7 +2609,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -2618,14 +2618,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-im-norden-des-landkreises-muenchen": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -2837,14 +2837,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-kaufbeuren-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -2956,7 +2956,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -2965,13 +2965,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-kreis-kronach-e-v": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-16T13:36:40.622Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -3021,7 +3021,7 @@
 		},
 		"vhs-landkreis-amberg-sulzbach": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-10T13:27:14.704Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -3033,14 +3033,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-landshut-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -3289,8 +3289,8 @@
 		},
 		"vhs-lindau": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -3301,7 +3301,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -3310,7 +3310,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -3319,14 +3319,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-moosburg-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -3355,8 +3355,8 @@
 		},
 		"vhs-muehldorf-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -3408,7 +3408,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -3417,13 +3417,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-oberschleissheim-e-v": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-22T13:18:50.677Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -3453,8 +3453,8 @@
 		},
 		"vhs-puchheim-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-12-08T16:39:20.625Z",
 			"last_robots_skip_at": "2026-12-08T16:39:20.625Z",
@@ -3506,13 +3506,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-rieser-noerdlingen-e-v": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-12-16T15:57:02.707Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -3524,7 +3524,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -3533,14 +3533,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-schwabach": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-12-08T16:39:20.625Z",
 			"last_robots_skip_at": "2026-12-08T16:39:20.625Z",
@@ -3569,8 +3569,8 @@
 		},
 		"vhs-schwarzachtal": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -3599,8 +3599,8 @@
 		},
 		"vhs-stadt-fuerstenfeldbruck-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -3709,8 +3709,8 @@
 		},
 		"vhs-staedtedreieck-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -3762,8 +3762,8 @@
 			"last_checked_at": "2026-11-10T13:27:14.704Z",
 			"last_success_at": "2026-11-10T13:27:14.704Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-starnberger-see-e-v@2027-01-29T13:30",
@@ -3852,13 +3852,13 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-straubing-ggmbh": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-03T12:45:57.831Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-11-09T13:52:07.041Z",
@@ -3867,8 +3867,8 @@
 		},
 		"vhs-taufkirchen": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-12-08T16:39:20.625Z",
 			"last_robots_skip_at": "2026-12-08T16:39:20.625Z",
@@ -3900,9 +3900,9 @@
 					"time_known": true,
 					"place": "vhs, Ahornring 121, Raum 2.2",
 					"address": "Ahornring 121, 82024 Taufkirchen",
-					"status": "waitlist",
+					"status": "booked_out",
 					"deadline": null,
-					"registration_method": "online",
+					"registration_method": null,
 					"source_url": "https://www.vhs-taufkirchen.de/kurse/integration-einbuergerung/einbuergerungstest/kurs/Einbuergerungstest/262-30022",
 					"link_ok": true,
 					"eligibility": null,
@@ -3932,13 +3932,33 @@
 					"lat": 48.048001,
 					"lon": 11.599125,
 					"location": "venue"
+				},
+				{
+					"id": "vhs-taufkirchen@2027-02-17T16:00",
+					"centre_id": "vhs-taufkirchen",
+					"starts_at": "2027-02-17T16:00:00+01:00",
+					"time_known": true,
+					"place": "vhs, Ahornring 121, Raum 2.2",
+					"address": "Ahornring 121, 82024 Taufkirchen",
+					"status": "free",
+					"deadline": null,
+					"registration_method": "online",
+					"source_url": "https://www.vhs-taufkirchen.de/kurse/integration-einbuergerung/einbuergerungstest/kurs/Einbuergerungstest/262-30024",
+					"link_ok": true,
+					"eligibility": null,
+					"first_seen_at": "2026-12-18T11:16:08.550Z",
+					"removed_at": null,
+					"baseline": false,
+					"lat": 48.048001,
+					"lon": 11.599125,
+					"location": "venue"
 				}
 			]
 		},
 		"vhs-traunreut-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4030,7 +4050,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4039,14 +4059,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"vhs-unterhaching-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4075,8 +4095,8 @@
 		},
 		"vhs-verband-landau-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4105,8 +4125,8 @@
 		},
 		"vhs-vilsbiburg": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4135,8 +4155,8 @@
 		},
 		"vhs-waldkraiburg-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4208,7 +4228,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4217,7 +4237,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4226,8 +4246,8 @@
 			"last_checked_at": "2026-11-18T13:55:21.288Z",
 			"last_success_at": "2026-11-18T13:55:21.288Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-weiterbildungsakademie-kehlheim-e-v@2027-01-15T14:00",
@@ -4296,8 +4316,8 @@
 			"last_checked_at": "2026-11-15T12:43:01.925Z",
 			"last_success_at": "2026-11-15T12:43:01.925Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
 				{
 					"id": "vhs-wuerzburg@2027-01-14T09:15",
@@ -4366,7 +4386,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4375,7 +4395,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4384,7 +4404,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4393,7 +4413,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4402,7 +4422,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4411,7 +4431,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4420,14 +4440,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"volkshochschule-eching-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4556,8 +4576,8 @@
 		},
 		"volkshochschule-guenzburg": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4649,7 +4669,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4658,29 +4678,9 @@
 			"last_checked_at": "2026-11-10T13:27:14.704Z",
 			"last_success_at": "2026-11-10T13:27:14.704Z",
 			"last_skip_reason": "robots",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
-			"last_robots_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
+			"last_robots_skip_at": "2026-12-18T11:16:08.550Z",
 			"listings": [
-				{
-					"id": "volkshochschule-im-landkreis-cham-e-v@2026-12-17T16:00",
-					"centre_id": "volkshochschule-im-landkreis-cham-e-v",
-					"starts_at": "2026-12-17T16:00:00+01:00",
-					"time_known": true,
-					"place": "VHS Haus 2, Eingang D, Seminarraum 3",
-					"address": "Pfarrer - Seidl - Str. 1, 93413 Cham",
-					"status": "booked_out",
-					"deadline": null,
-					"registration_method": "email",
-					"source_url": "https://www.vhs-cham.de/p/sprachen/einbuergerungstest-test-leben-in-deutschland/einbuergerungstest-461-C-BR46903",
-					"link_ok": true,
-					"eligibility": null,
-					"first_seen_at": "2026-11-02T07:17:38.989Z",
-					"removed_at": null,
-					"baseline": true,
-					"lat": 49.226342,
-					"lon": 12.657157,
-					"location": "venue"
-				},
 				{
 					"id": "volkshochschule-im-landkreis-cham-e-v@2027-01-14T16:00",
 					"centre_id": "volkshochschule-im-landkreis-cham-e-v",
@@ -4745,8 +4745,8 @@
 		},
 		"volkshochschule-im-landkreis-unterallgaeu-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4757,7 +4757,7 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
@@ -4766,14 +4766,14 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"volkshochschule-rottenburg-an-der-laaber-e-v": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4802,8 +4802,8 @@
 		},
 		"volkshochschule-straubing-bogen-ggmbh": {
 			"last_result": "ok",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
-			"last_success_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
+			"last_success_at": "2026-12-18T11:16:08.550Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
 			"last_robots_skip_at": null,
@@ -4832,7 +4832,7 @@
 		},
 		"volkshochschule-suedost-im-lkr-muenchen": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-12-04T05:55:20.421Z",
 			"last_skip_reason": null,
 			"last_skip_at": null,
@@ -4885,39 +4885,18 @@
 			"last_checked_at": null,
 			"last_success_at": null,
 			"last_skip_reason": "no-reader",
-			"last_skip_at": "2026-12-17T11:38:49.423Z",
+			"last_skip_at": "2026-12-18T11:16:08.550Z",
 			"last_robots_skip_at": null,
 			"listings": []
 		},
 		"zweckverband-vhs-im-landkreis-erding": {
 			"last_result": "failed",
-			"last_checked_at": "2026-12-17T11:38:49.423Z",
+			"last_checked_at": "2026-12-18T11:16:08.550Z",
 			"last_success_at": "2026-11-03T12:45:57.831Z",
 			"last_skip_reason": "robots",
 			"last_skip_at": "2026-11-09T13:52:07.041Z",
 			"last_robots_skip_at": "2026-11-09T13:52:07.041Z",
-			"listings": [
-				{
-					"id": "zweckverband-vhs-im-landkreis-erding@2026-12-17T16:00",
-					"centre_id": "zweckverband-vhs-im-landkreis-erding",
-					"starts_at": "2026-12-17T16:00:00+01:00",
-					"time_known": true,
-					"place": "Erding, VHS-Haus, Raum B 215",
-					"address": "Lethnerstraße 13, 85435 Erding",
-					"status": "unknown",
-					"deadline": null,
-					"registration_method": "in_person",
-					"source_url": "https://www.vhs-erding.de/p/deutsch-integration/pruefungen/einbuergerungstest/pruefung-einbuergerungstest-664-C-262-4089",
-					"link_ok": true,
-					"eligibility": null,
-					"first_seen_at": "2026-11-02T07:17:38.989Z",
-					"removed_at": null,
-					"baseline": true,
-					"lat": 48.302145,
-					"lon": 11.911826,
-					"location": "venue"
-				}
-			]
+			"listings": []
 		}
 	}
 }
